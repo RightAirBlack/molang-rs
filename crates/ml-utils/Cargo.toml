@@ -1,0 +1,9 @@
+[package]
+name = "ml-utils"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+string-interner.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true

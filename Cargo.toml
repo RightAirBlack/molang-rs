@@ -1,0 +1,27 @@
+[workspace]
+members = ["crates/ml-lexer", "crates/ml-parser", "crates/ml-utils"]
+resolver = "2"
+
+[workspace.package]
+name = "molang-rs"
+version = "0.1.0"
+authors = ["RightAirBlack"]
+description = "A lightweight and AST-based interpreter!"
+edition = "2024"
+[workspace.dependencies]
+string-interner = { version = "0.19.0" }
+anyhow = { version = "1.0.99" }
+thiserror = { version = "2.0.16" }
+strum = { version = "0.27" }
+strum_macros = { version = "0.27" }
+# workspace crates
+ml-utils = { path = "./crates/ml-utils" }
+ml-parser = { path = "./crates/ml-parser" }
+ml-lexer = { path = "./crates/ml-lexer" }
+[package]
+name = "molang-rs-cli"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+
+[dependencies]
